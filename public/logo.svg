@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="diTrinity Healthcare">
+  <!-- Four-node connected care network: Pathology, Radiology, Oncology, Cardiology -->
+  <circle cx="24" cy="24" r="5.5" fill="#176B87"/>
+  <circle cx="24" cy="8" r="4.5" fill="#2BAE9B"/>
+  <circle cx="38" cy="24" r="4.5" fill="#5CC8C1"/>
+  <circle cx="24" cy="40" r="4.5" fill="#2BAE9B"/>
+  <circle cx="10" cy="24" r="4.5" fill="#5CC8C1"/>
+  <path d="M24 12.5V18.5M35.5 24H29.5M24 35.5V29.5M12.5 24H18.5" stroke="#123047" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  <path d="M27.2 11.2L32.8 16.8M32.8 31.2L27.2 36.8M16.8 32.8L11.2 27.2M11.2 20.8L16.8 15.2" stroke="#176B87" stroke-width="1.75" stroke-linecap="round" opacity="0.45"/>
+</svg>
